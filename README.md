@@ -561,6 +561,8 @@ By participating you agree to the [Code of Conduct](CODE_OF_CONDUCT.md).
 Lucy is free, open source, and developed in spare time. If she saves you some of yours, you can chip in:
 
 <a href="https://ko-fi.com/alzin"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Support on Ko-fi" height="36"></a>
+<a href="https://paypal.me/ghaithalzin"><img src="https://img.shields.io/badge/Donate-PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate with PayPal" height="36"></a>
+<a href="https://buy.stripe.com/9B6bJ2e9Deue0PT7nN7N600"><img src="https://img.shields.io/badge/Tip%20by%20card-Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Tip by card with Stripe" height="36"></a>
 
 Support is entirely optional and buys no priority on issues or pull requests — it just keeps the API bills paid and the roadmap moving. Starring the repo and filing good bug reports helps just as much.
 
